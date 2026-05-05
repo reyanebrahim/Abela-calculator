@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f4f4f9;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+}
+
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+}
+
+.calculator {
+    background-color: #333;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+#display {
+    width: 100%;
+    height: 70px;
+    font-size: 28px;
+    text-align: right;
+    margin-bottom: 20px;
+    padding: 15px;
+    border: none;
+    background-color: #222;
+    color: #00ff00;
+    border-radius: 8px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+}
+
+.btn {
+    padding: 15px 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: #555;
+    color: white;
+    transition: 0.2s;
+}
+
+.btn:active { transform: scale(0.95); }
+.func { background-color: #ff9500; }
+.sci { background-color: #444; color: #4db8ff; }
+.equal { background-color: #28a745; }
+
+/* Group Button - Centered below calculator */
+#team-toggle {
+    width: 100%;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,123,255,0.3);
+}
+
+/* Responsive Scaling for Phones */
+@media (max-width: 400px) {
+    .calculator { padding: 10px; }
+    .btn { padding: 12px 2px; font-size: 14px; }
+    #display { height: 60px; font-size: 22px; }
+}
+
+/* Side Panel */
+.team-panel {
+    position: fixed;
+    right: -100%;
+    top: 0;
+    width: 80%;
+    max-width: 300px;
+    height: 100%;
+    background: #1a1a1a;
+    color: white;
+    padding: 40px 20px;
+    transition: 0.4s ease;
+    z-index: 2000;
+    box-shadow: -10px 0 20px rgba(0,0,0,0.5);
+}
+
+.team-panel.active { right: 0; }
+#member-list { list-style: none; margin-top: 20px; }
+#member-list li { padding: 12px 0; border-bottom: 1px solid #333; font-size: 15px; }
+.close-btn { background: #ff4444; color: white; border: none; width: 100%; padding: 12px; margin-top: 30px; border-radius: 5px; }

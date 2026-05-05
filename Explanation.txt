@@ -1,0 +1,20 @@
+Project: Scientific Calculator Explanation
+
+
+1. HTML (The Structure - 'The Skeleton'):
+- We use a <div> container with the class 'calculator' to hold everything.
+- An <input> tag with id 'display' acts as the screen. It is 'disabled' so users can't type letters into it.
+- Buttons are organized in a 'grid' layout. Each button has an 'onclick' attribute that calls a specific JavaScript function when clicked.
+
+
+2. CSS (The Styling - 'The Skin'):
+- We use 'Flexbox' on the body to perfectly center the calculator on the screen.
+- 'CSS Grid' (grid-template-columns: repeat(5, 1fr)) is used to create the 5-column layout for the buttons.
+- We used different colors for different types of buttons: Orange for clear/delete, Blue-ish for scientific functions, and Green for the equals sign to make it user-friendly.
+
+
+3. JavaScript (The Logic - 'The Brain'):
+- appendToDisplay(value): Takes the character of the button clicked and adds it to the screen string.
+- calculateResult(): This uses the 'eval()' function. Eval takes a string (like '2+2') and processes it as math logic.
+- calculateSci(func): This handles the advanced math. It uses the built-in 'Math' object in JavaScript (like Math.sin, Math.log, Math.sqrt) to perform complex calculations.
+- factorial(n): A custom loop-based function to calculate the product of all integers up to 'n'.
